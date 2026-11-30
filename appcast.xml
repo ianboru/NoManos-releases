@@ -3,6 +3,17 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.6.17</title>
+            <pubDate>Mon, 30 Nov 2026 13:35:21 -0500</pubDate>
+            <sparkle:version>20261130182814</sparkle:version>
+            <sparkle:shortVersionString>2.6.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Styled harness usage dropdown rows with weekday reset times, consistent human-readable model display names across pickers and usage views, and marketing page updates.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.17/NoManos-2.6.17.zip" length="274528199" type="application/octet-stream" sparkle:edSignature="yHGlHrAziStusnn3xV0Vn1zun/0JR8UZHx8aVcUHIdKvmaQVFcT4z8wnLpjMtKmm1OGDDNulnqp9u2lDsaJ2BA=="/>
+        </item>
+        <item>
             <title>2.6.16</title>
             <pubDate>Mon, 30 Nov 2026 03:57:31 -0500</pubDate>
             <sparkle:version>20261130085005</sparkle:version>
@@ -29,17 +40,6 @@
             <description sparkle:format="markdown"><![CDATA[Queued-to-parallel task conversion with improved retry handling, voice harness switching for misheard phrases, unified deterministic relevance checks and acknowledgment cleanup, and per-task topic assignment.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.14/NoManos-2.6.14.zip" length="272694227" type="application/octet-stream" sparkle:edSignature="udEWKdI9gg10a/w1AMMEa93xOjBPmZ+lYn1KlgDcjO7YpgQLoQAsyoXahKp7C3oDLtsRqEoTqDdWMZiOpTt/Ag=="/>
-        </item>
-        <item>
-            <title>2.6.13</title>
-            <pubDate>Thu, 26 Nov 2026 01:03:12 -0500</pubDate>
-            <sparkle:version>20261126055615</sparkle:version>
-            <sparkle:shortVersionString>2.6.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Improves transcript auto-scroll when scrolling manually, refines voice acknowledgment gating and relevance checks, updates the in-app guide and tips, and polishes settings layout.
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.13/NoManos-2.6.13.zip" length="272679264" type="application/octet-stream" sparkle:edSignature="OO9YFwhd3y9QIJtI101jKPwU2ozSuHHPqMYD5FYnxyulK95Fgy4XxV0u+4egdoFbhNCrgYd31yMX3t6B8pqDCA=="/>
         </item>
     </channel>
 </rss>
