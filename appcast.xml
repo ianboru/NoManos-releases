@@ -3,6 +3,17 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.6.18</title>
+            <pubDate>Tue, 01 Dec 2026 10:28:12 -0500</pubDate>
+            <sparkle:version>20261201152105</sparkle:version>
+            <sparkle:shortVersionString>2.6.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Improved phone microphone recovery and permission guidance across reconnects and app returns; expanded phone settings and usage limits; more reliable app restarts; calibration threshold persistence and layout improvements; task timing and retry context improvements; and updated marketing download links that follow the latest release feed.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.18/NoManos-2.6.18.zip" length="274563379" type="application/octet-stream" sparkle:edSignature="qSPIxLL+PZ7UJ340gcLKjHq3U+/FbiQ5zznznhdkRznU/8feiiCkPyk9mdCVRMBO0t6dKjvfZ2huL0aq3kkYAg=="/>
+        </item>
+        <item>
             <title>2.6.17</title>
             <pubDate>Mon, 30 Nov 2026 13:35:21 -0500</pubDate>
             <sparkle:version>20261130182814</sparkle:version>
@@ -29,17 +40,6 @@
 - Updates phone setup, platform limitations, and remote-use documentation.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.16/NoManos-2.6.16.zip" length="274508811" type="application/octet-stream" sparkle:edSignature="UzskFLgG2awq72CMK9hH6aF/oNjZQNDboMZJVxoUugnEev1kyvt/Pb3EojoQ/N4/2lXL5GGiyqavMdiLVbR4Aw=="/>
-        </item>
-        <item>
-            <title>2.6.14</title>
-            <pubDate>Thu, 26 Nov 2026 15:53:30 -0500</pubDate>
-            <sparkle:version>20261126204724</sparkle:version>
-            <sparkle:shortVersionString>2.6.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Queued-to-parallel task conversion with improved retry handling, voice harness switching for misheard phrases, unified deterministic relevance checks and acknowledgment cleanup, and per-task topic assignment.
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.14/NoManos-2.6.14.zip" length="272694227" type="application/octet-stream" sparkle:edSignature="udEWKdI9gg10a/w1AMMEa93xOjBPmZ+lYn1KlgDcjO7YpgQLoQAsyoXahKp7C3oDLtsRqEoTqDdWMZiOpTt/Ag=="/>
         </item>
     </channel>
 </rss>
