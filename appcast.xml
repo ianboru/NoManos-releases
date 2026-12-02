@@ -3,6 +3,17 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.6.19</title>
+            <pubDate>Wed, 02 Dec 2026 01:44:51 -0500</pubDate>
+            <sparkle:version>20261202063735</sparkle:version>
+            <sparkle:shortVersionString>2.6.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Adds in-app purchase funnel analytics and a developer events view, raises the phone's audio output volume range with leveling and a limiter, fixes spoken progress updates being cut off before the full response, and refreshes the marketing link preview.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.19/NoManos-2.6.19.zip" length="274586504" type="application/octet-stream" sparkle:edSignature="qOIVoXK+FMB8vx6Hj+tRXI7QUFnCpoE+043LEmJQIFd1eD7P7TaMsAAbeC+QZJ8TRJuDOTIE9Buklbo4YXJpDA=="/>
+        </item>
+        <item>
             <title>2.6.18</title>
             <pubDate>Tue, 01 Dec 2026 10:28:12 -0500</pubDate>
             <sparkle:version>20261201152105</sparkle:version>
@@ -23,23 +34,6 @@
             <description sparkle:format="markdown"><![CDATA[Styled harness usage dropdown rows with weekday reset times, consistent human-readable model display names across pickers and usage views, and marketing page updates.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.17/NoManos-2.6.17.zip" length="274528199" type="application/octet-stream" sparkle:edSignature="yHGlHrAziStusnn3xV0Vn1zun/0JR8UZHx8aVcUHIdKvmaQVFcT4z8wnLpjMtKmm1OGDDNulnqp9u2lDsaJ2BA=="/>
-        </item>
-        <item>
-            <title>2.6.16</title>
-            <pubDate>Mon, 30 Nov 2026 03:57:31 -0500</pubDate>
-            <sparkle:version>20261130085005</sparkle:version>
-            <sparkle:shortVersionString>2.6.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[NoManos 2.6.16
-
-- Optional phone finish alerts use Web Push to deliver final task summaries and failed-task outcomes when the remote is closed. Enable notifications from the phone remote; iPhone/iPad requires iOS/iPadOS 16.4 or later and a Home Screen installation. The Mac must remain running and online. Foreground presence reduces duplicate alerts, and rotating the pairing token revokes subscriptions.
-- Improves phone connection recovery after backgrounding, sleep, and network changes. Phone output works with both Hold-to-Talk and Always-On microphone modes, with improved speech interruption and audio controls.
-- Shows compact H/W usage readings in the phone coding-agent dropdown and refreshes installed providers even when idle. Unavailable or expired readings remain explicit.
-- Starts microphone capture reliably when opening or reopening NoManos and recovers after permission grants. Preserves captured speech around permission prompts and audio-engine interruptions where the operating system supplies audio.
-- Updates phone setup, platform limitations, and remote-use documentation.
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.16/NoManos-2.6.16.zip" length="274508811" type="application/octet-stream" sparkle:edSignature="UzskFLgG2awq72CMK9hH6aF/oNjZQNDboMZJVxoUugnEev1kyvt/Pb3EojoQ/N4/2lXL5GGiyqavMdiLVbR4Aw=="/>
         </item>
     </channel>
 </rss>
