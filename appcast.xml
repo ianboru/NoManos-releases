@@ -3,6 +3,17 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.6.20</title>
+            <pubDate>Fri, 04 Dec 2026 00:29:18 -0800</pubDate>
+            <sparkle:version>20261204014802</sparkle:version>
+            <sparkle:shortVersionString>2.6.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Adds automatic fallback to another AI provider when a usage limit is reached, a new project creation menu and dialog, and the ability to flag unintended transcript entries; improves voice responsiveness and speech detection in noisy or musical environments; enhances the phone remote with larger microphone tap targets, a scroll-to-bottom button, direct file sharing, and push notifications that open directly to updates; and improves microphone calibration and app restart reliability.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.20/NoManos-2.6.20.zip" length="274768520" type="application/octet-stream" sparkle:edSignature="Th2bmKmA8oPcxhBq6BfRIsn6Th9BjhaWMbqMO0gpOUBq2qeSyiyY6Y7+FNZ/ZTIxETxn0isH9P+k5DMAFFuvBA=="/>
+        </item>
+        <item>
             <title>2.6.19</title>
             <pubDate>Wed, 02 Dec 2026 01:44:51 -0500</pubDate>
             <sparkle:version>20261202063735</sparkle:version>
@@ -23,17 +34,6 @@
             <description sparkle:format="markdown"><![CDATA[Improved phone microphone recovery and permission guidance across reconnects and app returns; expanded phone settings and usage limits; more reliable app restarts; calibration threshold persistence and layout improvements; task timing and retry context improvements; and updated marketing download links that follow the latest release feed.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.18/NoManos-2.6.18.zip" length="274563379" type="application/octet-stream" sparkle:edSignature="qSPIxLL+PZ7UJ340gcLKjHq3U+/FbiQ5zznznhdkRznU/8feiiCkPyk9mdCVRMBO0t6dKjvfZ2huL0aq3kkYAg=="/>
-        </item>
-        <item>
-            <title>2.6.17</title>
-            <pubDate>Mon, 30 Nov 2026 13:35:21 -0500</pubDate>
-            <sparkle:version>20261130182814</sparkle:version>
-            <sparkle:shortVersionString>2.6.17</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Styled harness usage dropdown rows with weekday reset times, consistent human-readable model display names across pickers and usage views, and marketing page updates.
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.17/NoManos-2.6.17.zip" length="274528199" type="application/octet-stream" sparkle:edSignature="yHGlHrAziStusnn3xV0Vn1zun/0JR8UZHx8aVcUHIdKvmaQVFcT4z8wnLpjMtKmm1OGDDNulnqp9u2lDsaJ2BA=="/>
         </item>
     </channel>
 </rss>
