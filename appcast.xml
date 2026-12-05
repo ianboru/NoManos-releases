@@ -9,9 +9,7 @@
             <sparkle:shortVersionString>2.6.22</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Fixes background machine noise keeping the speech window open after you finish speaking. Recording now finishes when confident speech stops and preserves words already captured.
-
-Includes the optional anonymous usage analytics setting, which is off by default.
+            <description sparkle:format="markdown"><![CDATA[Improves voice responsiveness in noisy environments. Adds an optional way to help improve NoManos through anonymous usage sharing; it is off by default and excludes your content.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.22/NoManos-2.6.22.zip" length="274823473" type="application/octet-stream" sparkle:edSignature="ev2DtdlD+fnWIssFbjRB4+jtPZl5BxgzISDCCEFWazXpVAIG0XxsBxN1lvNYJ3WQpoFT5gnrrRIXQUVgqFweBA=="/>
         </item>
@@ -22,7 +20,7 @@ Includes the optional anonymous usage analytics setting, which is off by default
             <sparkle:shortVersionString>2.6.22</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Adds an optional anonymous usage analytics opt-in prompt and toggle in Settings -> Advanced. Analytics are off by default and, when enabled, share only high-level counts of prompts, tasks, and remote app activity—never your prompts, code, file paths, project names, audio, or error messages.
+            <description sparkle:format="markdown"><![CDATA[Adds an optional way to help improve NoManos through anonymous usage sharing. It is off by default and excludes your content.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.22/NoManos-2.6.22.zip" length="274825886" type="application/octet-stream" sparkle:edSignature="igKQq9+3TJK/nD2UQJSN8NI0F29QX4eMJtl+cwIzMPvv/BZvCDwMku1Nq6fXIxypARzL+wbLENCeFPLt3/YJBA=="/>
         </item>
@@ -33,7 +31,7 @@ Includes the optional anonymous usage analytics setting, which is off by default
             <sparkle:shortVersionString>2.6.21</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Improves recognition of spoken project names and automatic project switching, with clear spoken notices when the active project changes. Makes automatic AI provider switching more reliable when usage limits are reached. Adds project filtering to the phone chat, moves its microphone status beside the composer, and makes speech detection easier to see. NoManos now starts with the system default microphone on each launch.
+            <description sparkle:format="markdown"><![CDATA[Makes working across projects smoother, with more reliable voice input and fewer interruptions. Improves clarity and ease of use on your phone.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.21/NoManos-2.6.21.zip" length="274769300" type="application/octet-stream" sparkle:edSignature="zipaXPI+k/xlh+A7zJaPXD8UIN9RF2W5Lqww2FxVJlXumdD2Z/BosuCkk2pR9pPH6xyaPGuEMsPmtz7pJPz1BQ=="/>
         </item>
