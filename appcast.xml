@@ -3,6 +3,17 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.6.22</title>
+            <pubDate>Sat, 05 Dec 2026 13:58:40 -0800</pubDate>
+            <sparkle:version>20261205215228</sparkle:version>
+            <sparkle:shortVersionString>2.6.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Adds an optional anonymous usage analytics opt-in prompt and toggle in Settings -> Advanced. Analytics are off by default and, when enabled, share only high-level counts of prompts, tasks, and remote app activity—never your prompts, code, file paths, project names, audio, or error messages.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.22/NoManos-2.6.22.zip" length="274825886" type="application/octet-stream" sparkle:edSignature="igKQq9+3TJK/nD2UQJSN8NI0F29QX4eMJtl+cwIzMPvv/BZvCDwMku1Nq6fXIxypARzL+wbLENCeFPLt3/YJBA=="/>
+        </item>
+        <item>
             <title>2.6.21</title>
             <pubDate>Fri, 04 Dec 2026 22:56:44 -0800</pubDate>
             <sparkle:version>20261205064852</sparkle:version>
@@ -23,17 +34,6 @@
             <description sparkle:format="markdown"><![CDATA[Adds automatic fallback to another AI provider when a usage limit is reached, a new project creation menu and dialog, and the ability to flag unintended transcript entries; improves voice responsiveness and speech detection in noisy or musical environments; enhances the phone remote with larger microphone tap targets, a scroll-to-bottom button, direct file sharing, and push notifications that open directly to updates; and improves microphone calibration and app restart reliability.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.20/NoManos-2.6.20.zip" length="274768520" type="application/octet-stream" sparkle:edSignature="Th2bmKmA8oPcxhBq6BfRIsn6Th9BjhaWMbqMO0gpOUBq2qeSyiyY6Y7+FNZ/ZTIxETxn0isH9P+k5DMAFFuvBA=="/>
-        </item>
-        <item>
-            <title>2.6.19</title>
-            <pubDate>Wed, 02 Dec 2026 01:44:51 -0500</pubDate>
-            <sparkle:version>20261202063735</sparkle:version>
-            <sparkle:shortVersionString>2.6.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Adds in-app purchase funnel analytics and a developer events view, raises the phone's audio output volume range with leveling and a limiter, fixes spoken progress updates being cut off before the full response, and refreshes the marketing link preview.
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.19/NoManos-2.6.19.zip" length="274586504" type="application/octet-stream" sparkle:edSignature="qOIVoXK+FMB8vx6Hj+tRXI7QUFnCpoE+043LEmJQIFd1eD7P7TaMsAAbeC+QZJ8TRJuDOTIE9Buklbo4YXJpDA=="/>
         </item>
     </channel>
 </rss>
