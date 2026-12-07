@@ -9,7 +9,7 @@
             <sparkle:shortVersionString>2.6.24</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Adjust speech volume by a specific amount, such as "quieter by 20 percent" or "louder 30%". The phone remote now shows the project name inline in the header, and chat messages are cleaner without the "You" and "NoManos" labels. Improved responsiveness in voice recognition.
+            <description sparkle:format="markdown"><![CDATA[Adjust speech volume by a specific amount, such as "quieter by 20 percent" or "louder 30%". The phone remote now shows the project name inline in the header, and chat messages are cleaner without the "You" and "NoManos" labels.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.24/NoManos-2.6.24.zip" length="274852928" type="application/octet-stream" sparkle:edSignature="JIoU3JMWbxA+ADTY6rDQRhoDpoWsM6EwG+zPi/Bj6zJsYnWLE7HBy45IeXIbtzN8bqDB7ydcyMlj1Ec/SE8OCw=="/>
         </item>
