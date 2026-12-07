@@ -3,6 +3,21 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.6.23</title>
+            <pubDate>Sun, 06 Dec 2026 18:14:01 -0800</pubDate>
+            <sparkle:version>20261207020754</sparkle:version>
+            <sparkle:shortVersionString>2.6.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- The phone remote now shows clearer connection status and a redesigned microphone level meter.
+- The phone remote automatically reloads when it's out of date with the Mac app.
+- Phone chat is easier to follow, with clearer project labels and transcript filtering by project.
+- Clearer spoken notices when NoManos switches projects automatically.
+- An improved token usage graph with model selection and accurate date ranges.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.23/NoManos-2.6.23.zip" length="274848891" type="application/octet-stream" sparkle:edSignature="jPUdCbuXx4AEeL2yL52jFuh+ij6juSNLNVXAEYVzdT7VfWSXmLn5KjAosmlLEPMP5sWInZF+kVcCpdse0YyLDA=="/>
+        </item>
+        <item>
             <title>2.6.22</title>
             <pubDate>Sat, 05 Dec 2026 13:58:40 -0800</pubDate>
             <sparkle:version>20261205233503</sparkle:version>
@@ -23,17 +38,6 @@
             <description sparkle:format="markdown"><![CDATA[Adds an optional way to help improve NoManos through anonymous usage sharing. It is off by default and excludes your content.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.22/NoManos-2.6.22.zip" length="274825886" type="application/octet-stream" sparkle:edSignature="igKQq9+3TJK/nD2UQJSN8NI0F29QX4eMJtl+cwIzMPvv/BZvCDwMku1Nq6fXIxypARzL+wbLENCeFPLt3/YJBA=="/>
-        </item>
-        <item>
-            <title>2.6.21</title>
-            <pubDate>Fri, 04 Dec 2026 22:56:44 -0800</pubDate>
-            <sparkle:version>20261205064852</sparkle:version>
-            <sparkle:shortVersionString>2.6.21</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Makes working across projects smoother, with more reliable voice input and fewer interruptions. Improves clarity and ease of use on your phone.
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.21/NoManos-2.6.21.zip" length="274769300" type="application/octet-stream" sparkle:edSignature="zipaXPI+k/xlh+A7zJaPXD8UIN9RF2W5Lqww2FxVJlXumdD2Z/BosuCkk2pR9pPH6xyaPGuEMsPmtz7pJPz1BQ=="/>
         </item>
     </channel>
 </rss>
