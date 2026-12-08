@@ -3,6 +3,22 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.6.25</title>
+            <pubDate>Mon, 07 Dec 2026 19:35:42 -0800</pubDate>
+            <sparkle:version>20261208032927</sparkle:version>
+            <sparkle:shortVersionString>2.6.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- See remaining five-hour and weekly usage limits over time, with graphs grouped by AI provider or model.
+- Open and browse usage settings more smoothly and reliably.
+- Hear quicker acknowledgements when switching projects by voice, and change response detail with more natural phrasing.
+- Keep retried tasks together without duplicate entries in task history.
+- Follow active tasks more easily with a clearer activity card.
+- Improved app restart reliability.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.25/NoManos-2.6.25.zip" length="274941000" type="application/octet-stream" sparkle:edSignature="Yq9s7Pa6W2fDv9JtcGApUrTOwwx//0Ubozg+/iwywQKiL8MJbHWrz/uyUwo+as/LjRUq3Sccn82fFGcCnfRlDA=="/>
+        </item>
+        <item>
             <title>2.6.24</title>
             <pubDate>Mon, 07 Dec 2026 09:03:40 -0800</pubDate>
             <sparkle:version>20261207165731</sparkle:version>
@@ -27,17 +43,6 @@
 - An improved token usage graph with model selection and accurate date ranges.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.23/NoManos-2.6.23.zip" length="274848891" type="application/octet-stream" sparkle:edSignature="jPUdCbuXx4AEeL2yL52jFuh+ij6juSNLNVXAEYVzdT7VfWSXmLn5KjAosmlLEPMP5sWInZF+kVcCpdse0YyLDA=="/>
-        </item>
-        <item>
-            <title>2.6.22</title>
-            <pubDate>Sat, 05 Dec 2026 13:58:40 -0800</pubDate>
-            <sparkle:version>20261205233503</sparkle:version>
-            <sparkle:shortVersionString>2.6.22</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Improves voice responsiveness in noisy environments. Adds an optional way to help improve NoManos through anonymous usage sharing; it is off by default and excludes your content.
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.22/NoManos-2.6.22.zip" length="274823473" type="application/octet-stream" sparkle:edSignature="ev2DtdlD+fnWIssFbjRB4+jtPZl5BxgzISDCCEFWazXpVAIG0XxsBxN1lvNYJ3WQpoFT5gnrrRIXQUVgqFweBA=="/>
         </item>
     </channel>
 </rss>
