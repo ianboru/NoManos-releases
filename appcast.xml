@@ -3,6 +3,23 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.6.27</title>
+            <pubDate>Sat, 12 Dec 2026 16:58:33 -0800</pubDate>
+            <sparkle:version>20261213005205</sparkle:version>
+            <sparkle:shortVersionString>2.6.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Combine 5-hour and weekly usage limits in a single graph with separate toggles in Settings
+- Queue follow-up tasks automatically when cancelling a running task
+- Unload idle local models automatically to free memory when not in use
+- Fix unexpected project switching when another project is mentioned in passing
+- Reduce context usage during task follow-ups and retries
+- Improve microphone calibration retries with clearer guidance
+- Discover newly available Claude models when refreshing the model list
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.27/NoManos-2.6.27.zip" length="275367009" type="application/octet-stream" sparkle:edSignature="7sg1rcbt5i77+DQDd1kS8cujgtvfql8c+kgAfiP5IeaHl0L0rnNjDmyCMeHa0FdRjTGgdOkneUDkx7EGPS61DQ=="/>
+        </item>
+        <item>
             <title>2.6.26</title>
             <pubDate>Thu, 10 Dec 2026 18:30:02 -0800</pubDate>
             <sparkle:version>20261212055033</sparkle:version>
@@ -35,17 +52,6 @@
 - Improved app restart reliability.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.25/NoManos-2.6.25.zip" length="274941000" type="application/octet-stream" sparkle:edSignature="Yq9s7Pa6W2fDv9JtcGApUrTOwwx//0Ubozg+/iwywQKiL8MJbHWrz/uyUwo+as/LjRUq3Sccn82fFGcCnfRlDA=="/>
-        </item>
-        <item>
-            <title>2.6.24</title>
-            <pubDate>Mon, 07 Dec 2026 09:03:40 -0800</pubDate>
-            <sparkle:version>20261207165731</sparkle:version>
-            <sparkle:shortVersionString>2.6.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Adjust speech volume by a specific amount, such as "quieter by 20 percent" or "louder 30%". The phone remote now shows the project name inline in the header, and chat messages are cleaner without the "You" and "NoManos" labels.
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.24/NoManos-2.6.24.zip" length="274852928" type="application/octet-stream" sparkle:edSignature="JIoU3JMWbxA+ADTY6rDQRhoDpoWsM6EwG+zPi/Bj6zJsYnWLE7HBy45IeXIbtzN8bqDB7ydcyMlj1Ec/SE8OCw=="/>
         </item>
     </channel>
 </rss>
