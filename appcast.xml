@@ -3,6 +3,16 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.6.29</title>
+            <pubDate>Mon, 14 Dec 2026 14:52:05 -0800</pubDate>
+            <sparkle:version>20261214224528</sparkle:version>
+            <sparkle:shortVersionString>2.6.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.29/NoManos-2.6.29.zip" length="269354650" type="application/octet-stream" sparkle:edSignature="LTYQFq6RnDkNij7t3iAGIP1gtaR8ktaZW07PymeMho+Od07YEDxStlSQG5KIKgIeFVo4XLWbTQdsYevgpRZ0DA=="/>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ianboru/NoManos-releases/main/NoManos-2.6.29.txt</sparkle:releaseNotesLink>
+        </item>
+        <item>
             <title>2.6.28</title>
             <pubDate>Sat, 12 Dec 2026 17:22:23 -0800</pubDate>
             <sparkle:version>20261213011604</sparkle:version>
