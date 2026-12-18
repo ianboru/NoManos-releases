@@ -3,6 +3,19 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.6.32</title>
+            <pubDate>Fri, 18 Dec 2026 00:14:20 -0800</pubDate>
+            <sparkle:version>20261218080716</sparkle:version>
+            <sparkle:shortVersionString>2.6.32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[More reliable phone connections, with recent tasks easier to find.
+Clearer voice replies and more predictable volume.
+Smoother task recovery and a clearer usage graph.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.32/NoManos-2.6.32.zip" length="269446264" type="application/octet-stream" sparkle:edSignature="/zDK3CIIHQ5FqqLBrkFxskFz0cxmgfrgFNQn3vuRSjvGRPScZrtJjeKD3ijowle8tq5NnPDKQpnQ+uzc/fOiCA=="/>
+        </item>
+        <item>
             <title>2.6.31</title>
             <pubDate>Wed, 16 Dec 2026 16:05:57 -0800</pubDate>
             <sparkle:version>20261216235930</sparkle:version>
@@ -27,16 +40,6 @@
 - Settings polish and general reliability improvements
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.30/NoManos-2.6.30.zip" length="269483546" type="application/octet-stream" sparkle:edSignature="KKS25OG2kJcUoD3iMjx+1VGeuP4ZjxxvBgxE8sEpbzzmbOruvhWrTs8FDBI8MtkC3N5P5jEEHTcygSZUyYtfBg=="/>
-        </item>
-        <item>
-            <title>2.6.29</title>
-            <pubDate>Mon, 14 Dec 2026 14:52:05 -0800</pubDate>
-            <sparkle:version>20261214224528</sparkle:version>
-            <sparkle:shortVersionString>2.6.29</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.29/NoManos-2.6.29.zip" length="269354650" type="application/octet-stream" sparkle:edSignature="LTYQFq6RnDkNij7t3iAGIP1gtaR8ktaZW07PymeMho+Od07YEDxStlSQG5KIKgIeFVo4XLWbTQdsYevgpRZ0DA=="/>
-            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ianboru/NoManos-releases/main/NoManos-2.6.29.txt</sparkle:releaseNotesLink>
         </item>
         <item>
             <title>2.6.28</title>
