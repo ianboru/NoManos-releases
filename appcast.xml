@@ -3,6 +3,19 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.7.0</title>
+            <pubDate>Sun, 20 Dec 2026 01:46:31 -0800</pubDate>
+            <sparkle:version>20261220093954</sparkle:version>
+            <sparkle:shortVersionString>2.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Easier-to-use Phone Remote controls and settings
+- More reliable listening from your phone
+- General improvements and fixes
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.7.0/NoManos-2.7.0.zip" length="269631057" type="application/octet-stream" sparkle:edSignature="o9mAa+W9+UfX462muos7Js+V32Y7bvHBn62DA3FotKnVyQrR2eKqT9SyiVp3QeIPKW/qaK37UrI+zQuU/wYUDw=="/>
+        </item>
+        <item>
             <title>2.6.33</title>
             <pubDate>Fri, 18 Dec 2026 12:55:21 -0800</pubDate>
             <sparkle:version>20261218204837</sparkle:version>
@@ -25,19 +38,6 @@ Clearer voice replies and more predictable volume.
 Smoother task recovery and a clearer usage graph.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.32/NoManos-2.6.32.zip" length="269446264" type="application/octet-stream" sparkle:edSignature="/zDK3CIIHQ5FqqLBrkFxskFz0cxmgfrgFNQn3vuRSjvGRPScZrtJjeKD3ijowle8tq5NnPDKQpnQ+uzc/fOiCA=="/>
-        </item>
-        <item>
-            <title>2.6.31</title>
-            <pubDate>Wed, 16 Dec 2026 16:05:57 -0800</pubDate>
-            <sparkle:version>20261216235930</sparkle:version>
-            <sparkle:shortVersionString>2.6.31</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- More reliable task handoffs between assistants
-- Model choices stay up to date automatically
-- Clearer usage graph and settings
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.31/NoManos-2.6.31.zip" length="269520030" type="application/octet-stream" sparkle:edSignature="NHqE1/WOWckOS6DZfMa1P0DqZ9RZwmfsEHcc17mYjh3aicXuJgIOd8tUahZmBLS8a4xugVr0da6SXhOX+Q3hAg=="/>
         </item>
         <item>
             <title>2.6.28</title>
