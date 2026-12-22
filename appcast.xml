@@ -3,6 +3,19 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.7.1</title>
+            <pubDate>Mon, 21 Dec 2026 19:08:56 -0800</pubDate>
+            <sparkle:version>20261222030209</sparkle:version>
+            <sparkle:shortVersionString>2.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[More reliable microphone selection, calibration and speech capture.
+A clearer microphone level meter.
+Smoother spoken progress updates and automatic recovery from stuck tasks.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.7.1/NoManos-2.7.1.zip" length="269690303" type="application/octet-stream" sparkle:edSignature="Ih+HtqQU3IKiqKZrLBy6SvgAQ7GfNdKUwUjlyZ1V5RG9I+bDuZ8Ao/unQmIBoBF1LbHWD8L9/MwRIHI413AkCQ=="/>
+        </item>
+        <item>
             <title>2.7.0</title>
             <pubDate>Sun, 20 Dec 2026 01:46:31 -0800</pubDate>
             <sparkle:version>20261220093954</sparkle:version>
@@ -25,19 +38,6 @@
             <description sparkle:format="markdown"><![CDATA[Clearer, more reliable voice input.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.33/NoManos-2.6.33.zip" length="269462618" type="application/octet-stream" sparkle:edSignature="t3RtdU0oP6ge7bBef5wznqdGP9P8r0e/67pdHFJuO3+s6e1A42YpeB5Swu602VV7ui6ZWp4y21zPzPk+hYg0AQ=="/>
-        </item>
-        <item>
-            <title>2.6.32</title>
-            <pubDate>Fri, 18 Dec 2026 00:14:20 -0800</pubDate>
-            <sparkle:version>20261218080716</sparkle:version>
-            <sparkle:shortVersionString>2.6.32</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[More reliable phone connections, with recent tasks easier to find.
-Clearer voice replies and more predictable volume.
-Smoother task recovery and a clearer usage graph.
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.6.32/NoManos-2.6.32.zip" length="269446264" type="application/octet-stream" sparkle:edSignature="/zDK3CIIHQ5FqqLBrkFxskFz0cxmgfrgFNQn3vuRSjvGRPScZrtJjeKD3ijowle8tq5NnPDKQpnQ+uzc/fOiCA=="/>
         </item>
         <item>
             <title>2.6.28</title>
