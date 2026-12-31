@@ -3,6 +3,19 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.7.5</title>
+            <pubDate>Wed, 30 Dec 2026 16:09:40 -0800</pubDate>
+            <sparkle:version>20261231000210</sparkle:version>
+            <sparkle:shortVersionString>2.7.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Faster, more reliable voice responses and acknowledgments on Mac and Phone Remote.
+- More accurate voice commands, project detection, and smoother listening.
+- Cleaner transcript and activity views with a new dismiss option for reports.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.7.5/NoManos-2.7.5.zip" length="270462053" type="application/octet-stream" sparkle:edSignature="c7yREBC3tQvCht3dZ0qTcs02M0wbp6FUTSLipyvjkj+sNVwIAbKBiUvVTzHGHlN7++cWvExfmBPgmPsN76QpCQ=="/>
+        </item>
+        <item>
             <title>2.7.4</title>
             <pubDate>Mon, 28 Dec 2026 00:37:21 -0800</pubDate>
             <sparkle:version>20261228083034</sparkle:version>
@@ -24,19 +37,6 @@
 - Smoother voice controls, acknowledgments, and fewer interruptions.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.7.3/NoManos-2.7.3.zip" length="270091257" type="application/octet-stream" sparkle:edSignature="INJZx4PMWkHUfzYvpHsg+J5xucCuypkEOdUa8ip0Nm/iMTlCB+QIdRpOscAD6AvrsDFWUCgwy59byEazs8pTAg=="/>
-        </item>
-        <item>
-            <title>2.7.2</title>
-            <pubDate>Wed, 23 Dec 2026 23:25:53 -0800</pubDate>
-            <sparkle:version>20261224071913</sparkle:version>
-            <sparkle:shortVersionString>2.7.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Easier project management in Settings, including removing projects.
-- Better voice control, microphone switching, and automatic muting during calls.
-- More reliable Phone Remote pairing and smoother handling of multiple tasks.
-]]></description>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.7.2/NoManos-2.7.2.zip" length="269766554" type="application/octet-stream" sparkle:edSignature="nzirFtTj/u/rL0tjBNGPgkocwnNhiVeBFYpe7lOE9minSGOi4aAaNp+5xoiOPFVggQsgVQqcKMisI734JcpvDw=="/>
         </item>
         <item>
             <title>2.6.28</title>
