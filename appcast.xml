@@ -3,6 +3,19 @@
     <channel>
         <title>NoManos</title>
         <item>
+            <title>2.7.7</title>
+            <pubDate>Fri, 01 Jan 2027 22:17:58 -0800</pubDate>
+            <sparkle:version>20270102060751</sparkle:version>
+            <sparkle:shortVersionString>2.7.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- More reliable voice responses and better handling of follow-ups and corrections.
+- A layout that works better in small windows.
+- Fewer tasks wrongly reported as blocked.
+]]></description>
+            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.7.7/NoManos-2.7.7.zip" length="270558879" type="application/octet-stream" sparkle:edSignature="zOT0lSiXHwDoVmM15JlNxRYJPDB6QA86DKwlWhbIBoS/IH2PwPhg8Ydx9xcc5ePTiYwH8lAQgakOLjAwaqDMAA=="/>
+        </item>
+        <item>
             <title>2.7.6</title>
             <pubDate>Wed, 30 Dec 2026 18:47:36 -0800</pubDate>
             <sparkle:version>20261231024033</sparkle:version>
@@ -26,16 +39,6 @@
 - Cleaner transcript and activity views with a new dismiss option for reports.
 ]]></description>
             <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.7.5/NoManos-2.7.5.zip" length="270462053" type="application/octet-stream" sparkle:edSignature="c7yREBC3tQvCht3dZ0qTcs02M0wbp6FUTSLipyvjkj+sNVwIAbKBiUvVTzHGHlN7++cWvExfmBPgmPsN76QpCQ=="/>
-        </item>
-        <item>
-            <title>2.7.4</title>
-            <pubDate>Mon, 28 Dec 2026 00:37:21 -0800</pubDate>
-            <sparkle:version>20261228083034</sparkle:version>
-            <sparkle:shortVersionString>2.7.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/ianboru/NoManos-releases/releases/download/v2.7.4/NoManos-2.7.4.zip" length="270244362" type="application/octet-stream" sparkle:edSignature="YwX4d1asAhnwQ8P94NEZkheFlI38LtPAgQSoJg9PCVTFJz28QcKiTH8nk+soHxAGh5wzoChOUdJqEZL/P65KBw=="/>
-            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/ianboru/NoManos-releases/main/NoManos-2.7.4.txt</sparkle:releaseNotesLink>
         </item>
         <item>
             <title>2.6.28</title>
